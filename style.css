@@ -68,7 +68,7 @@ font-weight:600;
 .hero{
 height:100vh;
 background:
-url("images/hero.jpg")
+url("images/hero.webp")
 center center/cover;
 position:relative;
 display:flex;
